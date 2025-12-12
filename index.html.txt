@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rohit Veterinary House | Lohardaga</title>
+  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body>
+
+<header>
+  <img src="images/logo.png" alt="Clinic Logo" class="logo">
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="resources.html">Resources</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>Trusted Veterinary Care in Lohardaga</h2>
+  <p>Modern treatment, practical guidance, and compassionate care for every animal.</p>
+  <a class="button" href="contact.html">Book Appointment</a>
+</section>
+
+<section class="section">
+  <h2>What Our Clients Say</h2>
+
+  <div class="testimonial">
+    <p>"Rohit Veterinary House saved my dog during an emergency. Very caring and professional."</p>
+    <strong>- Sunita Devi, Lohardaga</strong>
+  </div>
+
+  <div class="testimonial">
+    <p>"Best livestock treatment in the area. My cows recovered quickly with proper guidance."</p>
+    <strong>- Ramesh Oraon, Farmer</strong>
+  </div>
+
+  <div class="testimonial">
+    <p>"The tick prevention training was extremely helpful for our village. Thank you, sir."</p>
+    <strong>- Youth Club, Barwatoli</strong>
+  </div>
+</section>
+
+<footer>
+  © 2025 Rohit Veterinary House, Lohardaga
+</footer>
+
+</body>
+</html>
